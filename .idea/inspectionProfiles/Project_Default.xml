@@ -1,0 +1,105 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="CheckEmptyScriptTag" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="HtmlUnknownAttribute" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="myValues">
+        <value>
+          <list size="50">
+            <item index="0" class="java.lang.String" itemvalue="(click)" />
+            <item index="1" class="java.lang.String" itemvalue="[(ngModel)]" />
+            <item index="2" class="java.lang.String" itemvalue="[value]" />
+            <item index="3" class="java.lang.String" itemvalue="[disabled]" />
+            <item index="4" class="java.lang.String" itemvalue="[ngClass]" />
+            <item index="5" class="java.lang.String" itemvalue="[class]" />
+            <item index="6" class="java.lang.String" itemvalue="(ngModelChange)" />
+            <item index="7" class="java.lang.String" itemvalue="[ngModel]" />
+            <item index="8" class="java.lang.String" itemvalue="[class.text-rose-600]" />
+            <item index="9" class="java.lang.String" itemvalue="[class.border-amber-300]" />
+            <item index="10" class="java.lang.String" itemvalue="[class.dark:border-amber-900]" />
+            <item index="11" class="java.lang.String" itemvalue="[class.dark:border-rose-900]" />
+            <item index="12" class="java.lang.String" itemvalue="[class.border-rose-300]" />
+            <item index="13" class="java.lang.String" itemvalue="[class.bg-amber-100]" />
+            <item index="14" class="java.lang.String" itemvalue="[class.bg-rose-100]" />
+            <item index="15" class="java.lang.String" itemvalue="[class.text-amber-800]" />
+            <item index="16" class="java.lang.String" itemvalue="[class.text-rose-800]" />
+            <item index="17" class="java.lang.String" itemvalue="[class.mobile-nav-open]" />
+            <item index="18" class="java.lang.String" itemvalue="[class.sidebar-collapsed]" />
+            <item index="19" class="java.lang.String" itemvalue="[class.w-20]" />
+            <item index="20" class="java.lang.String" itemvalue="[class.w-64]" />
+            <item index="21" class="java.lang.String" itemvalue="[class.md:justify-center]" />
+            <item index="22" class="java.lang.String" itemvalue="[class.md:justify-between]" />
+            <item index="23" class="java.lang.String" itemvalue="[class.md:px-2]" />
+            <item index="24" class="java.lang.String" itemvalue="[class.md:px-5]" />
+            <item index="25" class="java.lang.String" itemvalue="[class.md:hidden]" />
+            <item index="26" class="java.lang.String" itemvalue="routerLink" />
+            <item index="27" class="java.lang.String" itemvalue="[routerLinkActiveOptions]" />
+            <item index="28" class="java.lang.String" itemvalue="routerLinkActive" />
+            <item index="29" class="java.lang.String" itemvalue="[attr.aria-expanded]" />
+            <item index="30" class="java.lang.String" itemvalue="[routerLink]" />
+            <item index="31" class="java.lang.String" itemvalue="(change)" />
+            <item index="32" class="java.lang.String" itemvalue="[min]" />
+            <item index="33" class="java.lang.String" itemvalue="[queryParams]" />
+            <item index="34" class="java.lang.String" itemvalue="[attr.aria-label]" />
+            <item index="35" class="java.lang.String" itemvalue="[class.w-full]" />
+            <item index="36" class="java.lang.String" itemvalue="[for]" />
+            <item index="37" class="java.lang.String" itemvalue="[id]" />
+            <item index="38" class="java.lang.String" itemvalue="[class.inline-block]" />
+            <item index="39" class="java.lang.String" itemvalue="[class.toast-permission]" />
+            <item index="40" class="java.lang.String" itemvalue="[class.toast-success]" />
+            <item index="41" class="java.lang.String" itemvalue="[class.toast-info]" />
+            <item index="42" class="java.lang.String" itemvalue="[class.toast-error]" />
+            <item index="43" class="java.lang.String" itemvalue="[class.toast-warning]" />
+            <item index="44" class="java.lang.String" itemvalue="[class.toast-leaving]" />
+            <item index="45" class="java.lang.String" itemvalue="(ngSubmit)" />
+            <item index="46" class="java.lang.String" itemvalue="aria-modal" />
+            <item index="47" class="java.lang.String" itemvalue="[class.bg-amber-500" />
+            <item index="48" class="java.lang.String" itemvalue="[class.border-amber-500]" />
+            <item index="49" class="java.lang.String" itemvalue="[class.border-rose-500]" />
+          </list>
+        </value>
+      </option>
+      <option name="myCustomValuesEnabled" value="true" />
+    </inspection_tool>
+    <inspection_tool class="HtmlUnknownTag" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="myValues">
+        <value>
+          <list size="28">
+            <item index="0" class="java.lang.String" itemvalue="nobr" />
+            <item index="1" class="java.lang.String" itemvalue="noembed" />
+            <item index="2" class="java.lang.String" itemvalue="comment" />
+            <item index="3" class="java.lang.String" itemvalue="noscript" />
+            <item index="4" class="java.lang.String" itemvalue="embed" />
+            <item index="5" class="java.lang.String" itemvalue="script" />
+            <item index="6" class="java.lang.String" itemvalue="lucide-icon" />
+            <item index="7" class="java.lang.String" itemvalue="router-outlet" />
+            <item index="8" class="java.lang.String" itemvalue="app-toast-container" />
+            <item index="9" class="java.lang.String" itemvalue="app-receptionist-dashboard" />
+            <item index="10" class="java.lang.String" itemvalue="app-pharmacist-overview" />
+            <item index="11" class="java.lang.String" itemvalue="app-staff-dashboard" />
+            <item index="12" class="java.lang.String" itemvalue="app-patient-dashboard" />
+            <item index="13" class="java.lang.String" itemvalue="app-doctor-dashboard" />
+            <item index="14" class="java.lang.String" itemvalue="app-admin-dashboard" />
+            <item index="15" class="java.lang.String" itemvalue="app-theme-switcher" />
+            <item index="16" class="java.lang.String" itemvalue="app-status-badge" />
+            <item index="17" class="java.lang.String" itemvalue="app-empty-state" />
+            <item index="18" class="java.lang.String" itemvalue="app-confirm-dialog" />
+            <item index="19" class="java.lang.String" itemvalue="app-pagination" />
+            <item index="20" class="java.lang.String" itemvalue="app-date-picker" />
+            <item index="21" class="java.lang.String" itemvalue="div" />
+            <item index="22" class="java.lang.String" itemvalue="app-dropdown-select" />
+            <item index="23" class="java.lang.String" itemvalue="app-appointment-card" />
+            <item index="24" class="java.lang.String" itemvalue="app-appointment-details-modal" />
+            <item index="25" class="java.lang.String" itemvalue="app-card" />
+            <item index="26" class="java.lang.String" itemvalue="app-stat-card" />
+            <item index="27" class="java.lang.String" itemvalue="hlm-carousel" />
+          </list>
+        </value>
+      </option>
+      <option name="myCustomValuesEnabled" value="true" />
+    </inspection_tool>
+    <inspection_tool class="LossyEncoding" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="SqlNoDataSourceInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="UastIncorrectHttpHeaderInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+  </profile>
+</component>
