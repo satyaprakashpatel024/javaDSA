@@ -2,10 +2,13 @@ import java.util.Scanner;
 
 public class Change {
     private static int getChange(int m) {
-        //write your code here
-        if(m%10==0) return m/10;
-        if(m%5==0) return m/5;
-        return (m/10)+(m%10)/5+(m%10)%5;
+        int coins = 0;
+        coins += m / 10;  // count tens
+        m %= 10;
+        coins += m / 5;   // count fives
+        m %= 5;
+        coins += m;       // remaining ones
+        return coins;
     }
 
     public static void main(String[] args) {

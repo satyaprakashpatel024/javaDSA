@@ -1,10 +1,14 @@
 package datetime;
 
-import java.time.ZonedDateTime;
+import java.time.LocalDate;
+import java.time.LocalTime;
+import java.time.format.DateTimeFormatter;
+import java.util.Locale;
 
 public class Main {
     public static void main(String[] args) {
-        ZonedDateTime zonedDateTime = ZonedDateTime.now();
-        System.out.println("Current date and time with timezone: " + zonedDateTime);
+        LocalDate now = LocalDate.now();
+        String now1 = LocalTime.now().format(DateTimeFormatter.ofPattern("HH:mm:ss a").withLocale(Locale.ENGLISH)).toUpperCase();
+        System.out.println("Current date : " + now + " Time : " + now1);
     }
 }
